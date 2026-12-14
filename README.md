@@ -97,8 +97,8 @@ Le travail a été réparti entre les trois membres du groupe de la manière sui
 
 | User Stories  | Responsable              |
 |---------------|--------------------------|
-| US-01 à US-05 | Dembélé Marième          |
-| US-06 à US-12 | Khalil Rim               |
+| US-01 à US-06 | Dembele Marième          |
+| US-07 à US-12 | Khalil Rim               |
 | US-13 à US-17 | Cissé Zakaria Souleymane |
 
 ### Compatibilité avec les anciens navigateurs
